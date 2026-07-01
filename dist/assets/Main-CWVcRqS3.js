@@ -1,0 +1,1 @@
+import{V as e,nt as t,t as n}from"./index-BmSmJy1B.js";var r={};function i(n,r){return t(),e(`div`,null,`Main`)}var a=n(r,[[`render`,i]]);export{a as default};

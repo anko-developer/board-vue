@@ -1,0 +1,56 @@
+{
+  "name": "board-vue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode dev",
+    "build": "vue-tsc -b && vite build",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{ts,vue,js,json,css}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,vue,js,json,css}\"",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "^1.7.6",
+    "@lucide/vue": "^1.17.0",
+    "@tanstack/vue-query": "^5.90.5",
+    "@tiptap/extension-image": "^3.22.5",
+    "@tiptap/extension-table": "^3.22.5",
+    "@tiptap/extension-table-cell": "^3.22.5",
+    "@tiptap/extension-table-header": "^3.22.5",
+    "@tiptap/extension-table-row": "^3.22.5",
+    "@tiptap/extension-underline": "^3.22.5",
+    "@tiptap/pm": "^3.22.5",
+    "@tiptap/starter-kit": "^3.22.5",
+    "@tiptap/vue-3": "^3.22.5",
+    "axios": "^1.13.4",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
+    "lodash": "^4.17.23",
+    "pinia": "^3.0.3",
+    "pinia-plugin-persistedstate": "^4.0.0",
+    "qs": "^6.14.1",
+    "reka-ui": "^2.9.7",
+    "tailwind-merge": "^3.5.0",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/lodash": "^4.17.0",
+    "@types/node": "^24.0.0",
+    "@types/qs": "^6.14.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.4.2",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "vite": "npm:rolldown-vite@7.2.5",
+    "vue-tsc": "^2.2.0"
+  },
+  "resolutions": {
+    "vite": "npm:rolldown-vite@7.2.5"
+  }
+}

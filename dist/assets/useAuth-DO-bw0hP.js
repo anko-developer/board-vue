@@ -1,0 +1,1 @@
+import{n as e,t}from"./client-CWG_b_8q.js";const n=async e=>{let{data:n}=await t().post(`/auth/login`,e);return n},r=async e=>{let{data:n}=await t().post(`/auth/logout`,e);return n},i=()=>e({mutationFn:e=>n(e)}),a=()=>e({mutationFn:e=>r(e)});export{a as n,i as t};

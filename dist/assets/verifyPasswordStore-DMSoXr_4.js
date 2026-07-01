@@ -1,0 +1,1 @@
+import{D as e,yt as t}from"./index-BmSmJy1B.js";const n=e(`verifyPassword`,()=>{let e=t([]),n=t([]);function r(t,r){let i=t===`notice`?e:n;i.value.includes(r)||(i.value=[...i.value,r])}function i(t,r){return(t===`notice`?e:n).value.includes(r)}return{noticeVerifyIds:e,newsVerifyIds:n,addVerifyIdx:r,isVerify:i}},{persist:{storage:sessionStorage}});export{n as t};
